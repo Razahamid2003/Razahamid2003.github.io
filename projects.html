@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Work — Raza Hamid</title>
+<meta name="description" content="Selected work by Raza Hamid — computer vision, air-gapped RAG, NLP and full-stack engineering, plus peer-reviewed publications." />
+<script>
+  document.documentElement.className = "js";
+  setTimeout(function () {
+    if (!window.__rhInit) document.documentElement.classList.add("force-show");
+  }, 1500);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;450;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html" aria-label="Raza Hamid — home"><span class="mark">RH</span><span>Raza Hamid</span></a>
+    <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" aria-current="page">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="phead">
+    <div class="wrap">
+      <span class="eyebrow" data-reveal>Selected work</span>
+      <h1 class="display" data-reveal data-d="1">Things I've<br>designed, built<br>&amp; shipped.</h1>
+      <p class="lead measure" data-reveal data-d="2">A mix of research, production systems and full-stack engineering — each one a problem I owned from first sketch to working result.</p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="wrap">
+      <div class="projects">
+
+        <!-- 01 -->
+        <article class="project" data-reveal>
+          <div class="project__idx">01</div>
+          <div>
+            <div class="project__head">
+              <h3 class="h3">Council-Based Crop Disease Detection</h3>
+              <span class="project__kind">Senior Year Project</span>
+            </div>
+            <div class="project__date">Sep 2025 — May 2026 · Published (IEEE COMPSAC 2026)</div>
+            <p>A 155-class crop-disease classification framework spanning 21 crops and 298K+ images. A crop-aware routing system assigns each image to a dedicated CNN expert, with SCOLD integrated as a confidence-gated vision-language expert for multimodal reasoning. Benchmarked fusion and meta-learning strategies against ConvNeXt, EfficientNet, ResNet50 and SCOLD. Earned a 4.0 GPA and a university Open Day poster.</p>
+            <div class="project__metrics">
+              <div class="project__metric"><div class="v">96.14%</div><div class="k">Accuracy</div></div>
+              <div class="project__metric"><div class="v">84.00</div><div class="k">Macro F1</div></div>
+              <div class="project__metric"><div class="v">298K+</div><div class="k">Images</div></div>
+              <div class="project__metric"><div class="v">155</div><div class="k">Classes</div></div>
+            </div>
+            <div class="tags">
+              <span class="tag">PyTorch</span><span class="tag">Swin Transformer</span><span class="tag">Vision-Language Models</span><span class="tag">Mixture-of-Experts</span><span class="tag">Ensemble Learning</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 -->
+        <article class="project" data-reveal>
+          <div class="project__idx">02</div>
+          <div>
+            <div class="project__head">
+              <h3 class="h3">Offline RAG System</h3>
+              <span class="project__kind">Government Deployment</span>
+            </div>
+            <div class="project__date">Dec 2025 — Ongoing</div>
+            <p>A fully air-gapped retrieval-augmented generation system for confidential document retrieval and offline answer generation — on-prem indexing, zero external calls, telemetry removed. A production-grade ingestion pipeline handles mixed formats with incremental upserts, deduped chunk IDs and deletion sync. Answer faithfulness improved through hybrid retrieval, cross-encoder reranking and multi-hop query decomposition.</p>
+            <div class="project__metrics">
+              <div class="project__metric"><div class="v">~10×</div><div class="k">Faster retrieval</div></div>
+              <div class="project__metric"><div class="v">0</div><div class="k">External calls</div></div>
+              <div class="project__metric"><div class="v">Hybrid</div><div class="k">Retrieval + rerank</div></div>
+            </div>
+            <div class="tags">
+              <span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">BM25</span><span class="tag">Ollama</span><span class="tag">HF Embeddings</span><span class="tag">Streamlit</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 -->
+        <article class="project" data-reveal>
+          <div class="project__idx">03</div>
+          <div>
+            <div class="project__head">
+              <h3 class="h3">ElevatEd</h3>
+              <span class="project__kind">Software Engineering</span>
+            </div>
+            <div class="project__date">Jan 2026 — May 2026</div>
+            <p>A peer-tutoring marketplace connecting students and tutors through a free online platform. Built from scratch with Agile planning — weekly meetings, roadmaps, issues and user-focused milestones. Led a team of five engineers across UML diagrams, JavaDocs, storyboards and maintainable application code, designed around usability, efficiency, security and API-backed functionality.</p>
+            <div class="tags">
+              <span class="tag">Java</span><span class="tag">Android Studio</span><span class="tag">Firebase</span><span class="tag">Stripe API</span><span class="tag">Google Calendar API</span><span class="tag">Figma</span>
+            </div>
+          </div>
+          <a class="project__link" href="https://github.com/Razahamid2003/ElevateEd.git" target="_blank" rel="noopener" aria-label="View ElevatEd on GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+          </a>
+        </article>
+
+        <!-- 04 -->
+        <article class="project" data-reveal>
+          <div class="project__idx">04</div>
+          <div>
+            <div class="project__head">
+              <h3 class="h3">LangChain RAG-Fusion Chatbot + Agents</h3>
+              <span class="project__kind">NLP</span>
+            </div>
+            <div class="project__date">Nov 2025</div>
+            <p>A Streamlit chatbot with persistent history, PDF upload, and Plain / RAG-Fusion / Router-based RAG pipelines — implemented end-to-end from scratch. An LLM critic scores and compares variants in a single run. Also includes a tool-calling agent (web search, task management, device state) and a multi-agent deliberation pipeline where specialist agents propose alternatives and an orchestrator produces the final response.</p>
+            <div class="tags">
+              <span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Google Gemini</span><span class="tag">Tavily</span><span class="tag">HF Embeddings</span><span class="tag">Streamlit</span>
+            </div>
+          </div>
+          <a class="project__link" href="https://github.com/Razahamid2003/NLP-Projects/tree/main/PA4" target="_blank" rel="noopener" aria-label="View RAG-Fusion project on GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+          </a>
+        </article>
+
+        <!-- 05 -->
+        <article class="project" data-reveal>
+          <div class="project__idx">05</div>
+          <div>
+            <div class="project__head">
+              <h3 class="h3">Urdu News Sentiment Analyzer</h3>
+              <span class="project__kind">Machine Learning</span>
+            </div>
+            <div class="project__date">Sep 2024 — Dec 2024</div>
+            <p>Led a team of five in building a sentiment-analysis system for Urdu news articles, from data collection to model evaluation. Developed custom web-scraping pipelines to extract Urdu-language news from multiple sources, conducted EDA to uncover linguistic patterns, and trained a classifier to categorize content by emotional tone and topical relevance.</p>
+            <div class="tags">
+              <span class="tag">PyTorch</span><span class="tag">Transformers</span><span class="tag">scikit-learn</span><span class="tag">BeautifulSoup</span><span class="tag">Pandas</span>
+            </div>
+          </div>
+          <a class="project__link" href="https://github.com/Razahamid2003/LUMS-Projects/tree/main/LUMS%20Projects/Machine%20Learning%20(CS-438)/News%20Sentiment%20Analysis" target="_blank" rel="noopener" aria-label="View News Sentiment Analyzer on GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section class="section section--soft">
+    <div class="wrap">
+      <div class="shead">
+        <span class="eyebrow" data-reveal>Publications</span>
+        <h2 class="h2" data-reveal data-d="1">Peer-reviewed research.</h2>
+      </div>
+
+      <div data-reveal>
+        <article class="pub">
+          <span class="pub__status pub__status--ok">Accepted</span>
+          <h3 class="pub__title">Council-Based Fusion of Models for Robust Multi-Class Crop Disease Classification</h3>
+          <p class="pub__venue">Digi-Health Workshop — IEEE 50th Annual COMPSAC 2026, Madrid, Spain · Jul 7–10, 2026</p>
+          <p class="pub__authors">Raza, Arham, Ibrahim</p>
+        </article>
+        <article class="pub">
+          <span class="pub__status pub__status--sub">Submitted</span>
+          <h3 class="pub__title">Council-Based Fusion of Models for Robust Multi-Class Crop Disease Classification</h3>
+          <p class="pub__venue">33rd International Conference on Neural Information Processing (ICONIP 2026), Melbourne · Nov 23–27, 2026</p>
+          <p class="pub__authors">Raza, Arham, Ibrahim</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="cta-band" data-reveal>
+        <div class="cta-band__glow" aria-hidden="true"></div>
+        <h2 class="h2">Want the full picture?</h2>
+        <p class="lead">More code lives on my GitHub — and I'm always happy to walk through any of these in detail.</p>
+        <div class="hero__cta" style="justify-content:center; margin-top:34px;">
+          <a class="btn" href="contact.html">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost" href="https://github.com/Razahamid2003" target="_blank" rel="noopener">Visit GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html"><span class="mark">RH</span><span>Raza Hamid</span></a>
+        <p class="lead">AI / ML engineer based in Islamabad, Pakistan — building systems that reason, retrieve and see.</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4>Site</h4>
+          <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Work</a><a href="contact.html">Contact</a>
+        </div>
+        <div class="footer__col">
+          <h4>Elsewhere</h4>
+          <a href="https://github.com/Razahamid2003" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/raza-hamid-315627307/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:raza.hamid2003@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Raza Hamid. All rights reserved.</span>
+      <span>Designed &amp; built with care.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
